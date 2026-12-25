@@ -1,0 +1,14 @@
+root@ubuntu:~$ wget https://wordpress.org
+--2026-12-25 14:44:13--  https://wordpress.org/
+Resolving wordpress.org (wordpress.org)... 66.6.42.252, 2620:109:b00a::4206:2afc
+Connecting to wordpress.org (wordpress.org)|66.6.42.252|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: 'index.html'
+
+index.html                            [    <=>                                                    ] 181.48K   231KB/s    in 0.8s    
+
+2026-12-25 14:44:14 (231 KB/s) - 'index.html' saved [185833]
+
+root@ubuntu:~$ ^C
+root@ubuntu:~$ 

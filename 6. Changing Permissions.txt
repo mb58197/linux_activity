@@ -1,0 +1,28 @@
+6. Changing Permissions:
+=========================
+user
+$ 
+touch secure.txt
+user
+$ 
+ls -l
+total 0
+-rw-r--r-- 1 1075 1075 0 Oct 30 14:22 secure.txt
+user
+$ 
+chmod a=r secure.txt
+user
+$ 
+ls -l
+total 0
+-r--r--r-- 1 1075 1075 0 Oct 30 14:24 secure.txt
+user
+$ 
+chmod a=rx secure.txt
+user
+$ 
+ls -l
+total 0
+-r-xr-xr-x 1 1075 1075 0 Oct 30 14:24 secure.txt
+user
+$ 

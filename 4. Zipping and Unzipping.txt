@@ -1,0 +1,16 @@
+user$ mkdir test_dir 
+user$ ls
+test_dir
+user$ zip -r test_dir.zip test_dir
+  adding: test_dir/ (stored 0%)
+user$ ls
+test_dir
+test_dir.zip
+user$ unzip test_dir.zip -d unzipped_dir
+Archive:  test_dir.zip
+   creating: unzipped_dir/test_dir/
+user$ ls
+test_dir
+test_dir.zip
+unzipped_dir
+user$ 

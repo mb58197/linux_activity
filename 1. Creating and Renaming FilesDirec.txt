@@ -1,0 +1,51 @@
+1. Creating and Renaming Files/Directories
+============================================
+
+user
+$ 
+pwd
+/tmp/user/home
+user
+$ 
+mkdir test_dir
+user
+$ 
+ls -l
+total 0
+drwxr-xr-x 2 1071 1071 40 Oct 30 13:26 test_dir
+user
+$ 
+cd test_dir
+user
+$ 
+pwd
+/tmp/user/home/test_dir
+user
+$ 
+touch example.txt
+user
+$ 
+ls
+example.txt
+user
+$ 
+ls -l
+total 0
+-rw-r--r-- 1 1073 1073 0 Oct 30 13:27 example.txt
+user
+$ 
+mv example.text renamed_example.txt
+mv: cannot stat 'example.text': No such file or directory
+user
+$ 
+mv example.txt renamed_example.txt
+user
+$ 
+ls
+renamed_example.txt
+user
+$ 
+pwd
+/tmp/user/home/test_dir
+user
+$ 

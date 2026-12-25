@@ -1,0 +1,47 @@
+7. Working with Environment Variables:
+===========================================
+
+user$ 
+export
+export HOME='/tmp/user/home'
+export LANG='C.UTF-8'
+export LC_ALL='C.UTF-8'
+export LD_PRELOAD='/usr/local/lib/libdevurandom.so'
+export LOGNAME='runner'
+export OTEL_EXPORTER_OTLP_TRACES_ENDPOINT='unix:///dev/otel-grpc.sock'
+export OTEL_EXPORTER_OTLP_TRACES_PROTOCOL='grpc'
+export OTEL_TRACES_EXPORTER='otlp'
+export PATH='/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'
+export PWD='/tmp/user/home'
+export PYTHONPATH='/usr/lib/python3'
+export SHELL='/bin/sh'
+export SHLVL='2'
+export TEMP='/tmp/user/home/.tmp'
+export TERM='xterm'
+export TMP='/tmp/user/home/.tmp'
+export TMPDIR='/tmp/user/home/.tmp'
+export TRACEPARENT='00-192888a11f0c5d6c921188a084c908eb-76608e8a9e89f0d1-01'
+export USER='runner'
+user$ 
+export
+export HOME='/tmp/user/home'
+export LANG='C.UTF-8'
+export LC_ALL='C.UTF-8'
+export LD_PRELOAD='/usr/local/lib/libdevurandom.so'
+export LOGNAME='runner'
+export MY_VAR='Hello, Linux!'
+export OTEL_EXPORTER_OTLP_TRACES_ENDPOINT='unix:///dev/otel-grpc.sock'
+export OTEL_EXPORTER_OTLP_TRACES_PROTOCOL='grpc'
+export OTEL_TRACES_EXPORTER='otlp'
+export PATH='/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'
+export PWD='/tmp/user/home'
+export PYTHONPATH='/usr/lib/python3'
+export SHELL='/bin/sh'
+export SHLVL='2'
+export TEMP='/tmp/user/home/.tmp'
+export TERM='xterm'
+export TMP='/tmp/user/home/.tmp'
+export TMPDIR='/tmp/user/home/.tmp'
+export TRACEPARENT='00-192888a11f0c5d6c921188a084c908eb-76608e8a9e89f0d1-01'
+export USER='runner'
+user$ 
